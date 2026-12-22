@@ -1,2 +1,2 @@
-# trainifgdd
+# USD/NOK
 for traid
